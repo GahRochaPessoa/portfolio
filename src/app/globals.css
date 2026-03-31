@@ -1,26 +1,69 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Light theme tokens - Organic Palette */
+  --bg: #ffffff;
+  --bg-elevated: #f4f6f2; /* Subtle green-tinted white */
+  --text: #000000;
+  --text-muted: #4a5d4d; /* Muted olive-dark text */
+  --accent: #296f55; /* Forest Green */
+  --accent-secondary: #91a379; /* Olive Green */
+  --accent-cta: #b97b52; /* Terracotta */
+  --accent-foreground: #ffffff;
+  --border: rgba(41, 111, 85, 0.15);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+[data-theme="dark"] {
+  /* Dark theme tokens - Soft Organic Charcoal */
+  --bg: #121b16; /* Deep charcoal with a hint of forest green */
+  --bg-elevated: #1e2923; /* Slightly lighter, maintaining the green tint */
+  --text: #f1f5f9; /* Soft off-white to reduce eye strain */
+  --text-muted: #91a379; /* Olive Green for muted text */
+  --accent: #91a379; /* Olive Green for accents in dark mode */
+  --accent-secondary: #296f55; /* Forest Green */
+  --accent-cta: #b97b52; /* Keep Terracotta for CTA */
+  --accent-foreground: #ffffff;
+  --border: rgba(145, 163, 121, 0.2);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-inter), sans-serif;
+  overflow-x: hidden;
+}
+
+/* Glassmorphism utilities */
+.glass {
+  background: color-mix(in srgb, var(--bg-elevated) 80%, transparent);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+
+.glass-card {
+  background: color-mix(in srgb, var(--bg-elevated) 85%, transparent);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+/* Dynamic background gradient animation */
+@keyframes gradient-xy {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+.animate-gradient-xy {
+  animation: gradient-xy 15s ease infinite;
+  background-size: 400% 400%;
 }

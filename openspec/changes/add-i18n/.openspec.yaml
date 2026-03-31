@@ -1,0 +1,14 @@
+id: add-i18n
+title: Internationalization (i18n)
+status: proposing
+description: Implement multi-language support (EN/PT-BR) using localized routing and automatic detection.
+created_at: 2026-03-20
+updated_at: 2026-03-20
+authors:
+  - name: Gemini CLI
+    role: Senior Software Engineer
+links:
+  proposal: proposal.md
+  design: design.md
+  tasks: tasks.md
+  specs: ./specs

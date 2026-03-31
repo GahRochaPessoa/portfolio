@@ -1,0 +1,87 @@
+{
+  "Navbar": {
+    "home": "Início",
+    "about": "Sobre",
+    "blog": "Blog",
+    "contact": "Contato"
+  },
+  "Footer": {
+    "rights": "Todos os direitos reservados."
+  },
+  "Home": {
+    "badge": "Disponível para novas oportunidades",
+    "title_prefix": "Olá, eu sou o",
+    "description": "Criando experiências digitais elegantes, performantes e dinâmicas. Desenvolvo aplicações web modernas com foco em código limpo e interfaces de usuário excepcionais.",
+    "cta_explore": "Explorar Meu Trabalho",
+    "cta_contact": "Entre em Contato",
+    "features": {
+      "clean_architecture": {
+        "title": "Arquitetura Limpa",
+        "description": "Projetando sistemas escaláveis e sustentáveis usando padrões modernos de engenharia de software."
+      },
+      "high_performance": {
+        "title": "Alta Performance",
+        "description": "Otimizando para velocidade e eficiência, entregando aplicações web extremamente rápidas."
+      },
+      "modern_stack": {
+        "title": "Stack Moderna",
+        "description": "Utilizando Next.js, React e Tailwind CSS para construir interfaces de usuário de ponta."
+      }
+    }
+  },
+  "About": {
+    "title": "Saiba mais sobre mim.",
+    "description": "Aqui você encontrará um pouco mais sobre quem eu sou, minha formação acadêmica, alguns projetos representativos e as habilidades que utilizo para construir experiências web modernas.",
+    "sections": {
+      "who_am_i": {
+        "label": "Quem sou eu",
+        "content": "Sou um engenheiro de software focado na construção de aplicações web limpas, sustentáveis e centradas no usuário. Gosto de trabalhar em todo o stack, desde a criação de interfaces polidas até o design de arquiteturas de aplicações robustas."
+      },
+      "education": {
+        "label": "Educação",
+        "content": "Aqui você pode destacar sua educação formal, cursos e certificações. Podemos refinar este conteúdo com os detalhes reais da sua trajetória mais tarde."
+      },
+      "projects": {
+        "label": "Projetos",
+        "content": "Uma seleção curada de projetos que mostram como você pensa sobre problemas, estrutura código e entrega valor. Podemos linkar ou espelhar projetos-chave do seu portfólio principal aqui.",
+        "tip": "Dica: mais tarde podemos transformar isso em uma grade de cartões de projeto com links para demos ao vivo ou estudos de caso."
+      },
+      "skills": {
+        "label": "Habilidades",
+        "content": "Frontend, backend, ferramentas e soft skills nas quais você confia no seu dia a dia. Podemos dividir isso em categorias como Linguagens, Frameworks, Cloud & DevOps e Práticas."
+      }
+    },
+    "footer": "Quer colaborar em algo?",
+    "footer_link": "Entre em contato"
+  },
+  "Contact": {
+    "title": "Vamos conversar.",
+    "description": "Você pode me contatar via LinkedIn ou e-mail. Se tiver alguma dúvida, sinta-se à vontade para enviar uma mensagem usando o formulário abaixo.",
+    "linkedin": {
+      "title": "LinkedIn",
+      "description": "Prefere uma mensagem rápida? Conecte-se comigo no LinkedIn.",
+      "link": "Abrir perfil no LinkedIn"
+    },
+    "email": {
+      "title": "E-mail",
+      "description": "Se preferir enviar um e-mail diretamente, você pode me mandar uma mensagem."
+    },
+    "form": {
+      "title": "Envie uma pergunta",
+      "description": "Este formulário mostra uma mensagem de confirmação por enquanto. Mais tarde, podemos conectá-lo a uma rota de API ou provedor de e-mail.",
+      "success": "Mensagem enviada. Obrigado — responderei em breve.",
+      "name": "Nome",
+      "email": "E-mail",
+      "message": "Mensagem",
+      "send": "Enviar",
+      "direct_email": "Ou envie um e-mail diretamente para"
+    }
+  },
+  "Blog": {
+    "title": "Insights Técnicos e Novidades",
+    "description": "Compartilhando meus pensamentos sobre engenharia de software, tecnologias web modernas e o futuro das experiências digitais.",
+    "no_posts": "Nenhum post encontrado para este idioma. Volte mais tarde!",
+    "back": "Voltar para o blog",
+    "view_all": "Ver todos os posts"
+  }
+}

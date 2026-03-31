@@ -1,0 +1,87 @@
+{
+  "Navbar": {
+    "home": "Home",
+    "about": "About",
+    "blog": "Blog",
+    "contact": "Contact"
+  },
+  "Footer": {
+    "rights": "All rights reserved."
+  },
+  "Home": {
+    "badge": "Available for new opportunities",
+    "title_prefix": "Hi, I'm",
+    "description": "Crafting elegant, performant, and dynamic digital experiences. I build modern web applications with a focus on clean code and exceptional user interfaces.",
+    "cta_explore": "Explore My Work",
+    "cta_contact": "Get in Touch",
+    "features": {
+      "clean_architecture": {
+        "title": "Clean Architecture",
+        "description": "Designing scalable and maintainable systems using modern software engineering patterns."
+      },
+      "high_performance": {
+        "title": "High Performance",
+        "description": "Optimizing for speed velocity and efficiency, delivering lightning-fast web applications."
+      },
+      "modern_stack": {
+        "title": "Modern Tech Stack",
+        "description": "Leveraging Next.js, React, and Tailwind CSS to build cutting-edge user interfaces."
+      }
+    }
+  },
+  "About": {
+    "title": "Get to know me better.",
+    "description": "Here you'll find a bit more about who I am, my academic background, some representative projects, and the skills I use to build modern web experiences.",
+    "sections": {
+      "who_am_i": {
+        "label": "Who am I",
+        "content": "I'm a software engineer focused on building clean, maintainable, and user-centric web applications. I enjoy working across the stack, from crafting polished interfaces to designing robust application architecture."
+      },
+      "education": {
+        "label": "Education",
+        "content": "Here you can highlight your formal education, courses, and certifications. We can refine this content with your real background details later."
+      },
+      "projects": {
+        "label": "Projects",
+        "content": "A curated selection of projects that showcase how you think about problems, structure code, and deliver value. We can link or mirror key projects from your main portfolio here.",
+        "tip": "Tip: later we can turn this into a grid of project cards with links to live demos or case studies."
+      },
+      "skills": {
+        "label": "Skills",
+        "content": "Frontend, backend, tooling, and soft skills you rely on in your day-to-day work. We can break this into categories such as Languages, Frameworks, Cloud & DevOps, and Practices."
+      }
+    },
+    "footer": "Want to collaborate on something?",
+    "footer_link": "Get in touch"
+  },
+  "Contact": {
+    "title": "Let's talk.",
+    "description": "You can reach me via LinkedIn or email. If you have a question, feel free to send a message using the form below.",
+    "linkedin": {
+      "title": "LinkedIn",
+      "description": "Prefer a quick message? Connect with me on LinkedIn.",
+      "link": "Open LinkedIn profile"
+    },
+    "email": {
+      "title": "Email",
+      "description": "If you'd rather email directly, you can send me a message."
+    },
+    "form": {
+      "title": "Send a question",
+      "description": "This form shows a confirmation message for now. Later we can wire it to an API route or email provider.",
+      "success": "Message sent. Thanks — I'll get back to you soon.",
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "send": "Send",
+      "direct_email": "Or email me directly at"
+    }
+  },
+  "Blog": {
+    "title": "Technical Insights & Updates",
+    "description": "Sharing my thoughts on software engineering, modern web technologies, and the future of digital experiences.",
+    "no_posts": "No posts found for this language. Check back later!",
+    "back": "Back to blog",
+    "view_all": "View all posts"
+  }
+}

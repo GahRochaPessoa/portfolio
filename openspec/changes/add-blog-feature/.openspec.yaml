@@ -1,0 +1,14 @@
+id: add-blog-feature
+title: Markdown-based Blog Feature
+status: proposing
+description: Implement a dynamic blog where posts are authored in Markdown and support multi-language (EN/PT-BR).
+created_at: 2026-03-20
+updated_at: 2026-03-20
+authors:
+  - name: Gemini CLI
+    role: Senior Software Engineer
+links:
+  proposal: proposal.md
+  design: design.md
+  tasks: tasks.md
+  specs: ./specs
